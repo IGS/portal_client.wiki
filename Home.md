@@ -4,7 +4,7 @@ This site introduces users to the IGS Data Portal (based on GDC Data Portal). Th
 
 1. Human Microbiome Data Analysis and Coordination Center (HMPDACC) [Data portal](http://portal.hmpdacc.org)
 2. Neuroscience Multi-Omic Data Archive (NeMO) [Data Portal](http://portal.nemoarchive.org)
-3. IGS Genome Center for Infectious Disease (GCID) [Data Portal]](http://gcid-portal.igs.umaryland.edu/)
+3. IGS Genome Center for Infectious Disease (GCID) [Data Portal](http://gcid-portal.igs.umaryland.edu/)
 
 Thank you for your interest and feel free to send us feedback.
 
