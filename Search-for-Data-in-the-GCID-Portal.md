@@ -64,4 +64,17 @@ The user can download the manifest file(s) which includes the information needed
 
 Click on the <b>Download->Manifest</b> menu item see highlighted box in Figure above to download the manifest file to the local computer. You may also optionally download the metadata associated with the files in the manifest by downloading the <b>File Metadata</b> file.
 
+<B><i>Metadata Manifest File Example</i></b>
+```
+study_name	sample_name	sample_id	study_full_name	project_name
+ETEC human challenge studies	008_6_7_stool_1_8	79c6eea59f643a4068f062e11a56e96d	PRJNA338184	GCID
+ETEC human challenge studies	016_6_7_stool_1_4	79c6eea59f643a4068f062e11a70da57	PRJNA338184	GCID
+ETEC human challenge studies	015_6_4_stool_1_9E	79c6eea59f643a4068f062e11a64fc62	PRJNA338184	GCID
+ETEC human challenge studies	008_6_5_stool_1_7E	79c6eea59f643a4068f062e11a53af73	PRJNA338184	GCID
+ETEC human challenge studies	006_6_3_stool_1_4E	79c6eea59f643a4068f062e11a43aadf	PRJNA338184	GCID
+ETEC human challenge studies	016_6_9_stool_2_4	79c6eea59f643a4068f062e11a75dfe8	PRJNA338184	GCID
+ETEC human challenge studies	016_6_2_stool_1_4	79c6eea59f643a4068f062e11a69aeb1	PRJNA338184	GCID
+ETEC human challenge studies	001_6_9_stool_2_7	79c6eea59f643a4068f062e11a3e87bf	PRJNA338184	GCID
+ETEC human challenge studies	001_6_8_stool_2_7	79c6eea59f643a4068f062e11a3c95f1	PRJNA338184	GCID
+```
 [top](#top)
