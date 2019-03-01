@@ -62,11 +62,11 @@ The user can download the manifest file(s) which includes the information needed
 
 [[site_figures/gcid_data_portal/gcid-download-manifest.png]]
 
-Click on the <b>Download->Manifest</b> menu item see highlighted box in Figure above to download the manifest file to the local computer. You may also optionally download the metadata associated with the files in the manifest by downloading the <b>File Metadata</b> file.
+Click on the <b>Download->Manifest</b> menu item (see highlighted box in Figure above) to download the manifest file to the local computer. You may also optionally download the metadata associated with the files in the manifest by downloading the <b>File Metadata</b> file.
 
 <B><i>Metadata Manifest File Example</i></b>
 ```
-study_name	sample_name	sample_id	study_full_name	project_name
+study_name	                  sample_name       sample_id	                        study_full_name	project_name
 ETEC human challenge studies	008_6_7_stool_1_8	79c6eea59f643a4068f062e11a56e96d	PRJNA338184	GCID
 ETEC human challenge studies	016_6_7_stool_1_4	79c6eea59f643a4068f062e11a70da57	PRJNA338184	GCID
 ETEC human challenge studies	015_6_4_stool_1_9E	79c6eea59f643a4068f062e11a64fc62	PRJNA338184	GCID
@@ -77,4 +77,19 @@ ETEC human challenge studies	016_6_2_stool_1_4	79c6eea59f643a4068f062e11a69aeb1	
 ETEC human challenge studies	001_6_9_stool_2_7	79c6eea59f643a4068f062e11a3e87bf	PRJNA338184	GCID
 ETEC human challenge studies	001_6_8_stool_2_7	79c6eea59f643a4068f062e11a3c95f1	PRJNA338184	GCID
 ```
+
+<b><i>File Manifest</i></b>
+```
+file_id	md5	size	urls	sample_id
+79c6eea59f643a4068f062e11a93d7a7	N/A	261680548	ftp://ftp-trace.ncbi.nih.gov/sra/sra-instant/reads/ByRun/sra/SRR/SRR101/SRR1011299/SRR1011299.sra	79c6eea59f643a4068f062e11a93c6f6
+79c6eea59f643a4068f062e11a9418cc	N/A	246585029	ftp://ftp-trace.ncbi.nih.gov/sra/sra-instant/reads/ByRun/sra/SRR/SRR101/SRR1011298/SRR1011298.sra	79c6eea59f643a4068f062e11a940979
+79c6eea59f643a4068f062e11a93f361	N/A	229091979	ftp://ftp-trace.ncbi.nih.gov/sra/sra-instant/reads/ByRun/sra/SRR/SRR101/SRR1011300/SRR1011300.sra	79c6eea59f643a4068f062e11a93ddc4
+79c6eea59f643a4068f062e11a93bc6d	N/A	986994141	ftp://ftp-trace.ncbi.nih.gov/sra/sra-instant/reads/ByRun/sra/SRR/SRR101/SRR1011296/SRR1011296.sra	79c6eea59f643a4068f062e11a93a6ce
+79c6eea59f643a4068f062e11a9407cb	N/A	10030895	ftp://ftp-trace.ncbi.nih.gov/sra/sra-instant/reads/ByRun/sra/SRR/SRR101/SRR1011295/SRR1011295.sra	79c6eea59f643a4068f062e11a93fa63
+79c6eea59f643a4068f062e11a9429dd	N/A	226365416	ftp://ftp-trace.ncbi.nih.gov/sra/sra-instant/reads/ByRun/sra/SRR/SRR101/SRR1011301/SRR1011301.sra	79c6eea59f643a4068f062e11a941cc1
+79c6eea59f643a4068f062e11a937774	N/A	232558511	ftp://ftp-trace.ncbi.nih.gov/sra/sra-instant/reads/ByRun/sra/SRR/SRR101/SRR1011297/SRR1011297.sra	79c6eea59f643a4068f062e11a935e3a
+79c6eea59f643a4068f062e11a939ea7	N/A	1522623871	ftp://ftp-trace.ncbi.nih.gov/sra/sra-instant/reads/ByRun/sra/SRR/SRR101/SRR1011294/SRR1011294.sra	79c6eea59f643a4068f062e11a9386fd
+```
+
+Once you have the manifest files on your computer use the <b>Portal Client</b> to download the files described in the manifest files to you rcomputer.
 [top](#top)
