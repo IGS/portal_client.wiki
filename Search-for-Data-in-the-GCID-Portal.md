@@ -91,5 +91,5 @@ file_id	md5	size	urls	sample_id
 79c6eea59f643a4068f062e11a939ea7	N/A	1522623871	ftp://ftp-trace.ncbi.nih.gov/sra/sra-instant/reads/ByRun/sra/SRR/SRR101/SRR1011294/SRR1011294.sra	79c6eea59f643a4068f062e11a9386fd
 ```
 
-Once you have the manifest files on your computer use the <b>Portal Client</b> to download the files described in the manifest files to you rcomputer.
+Once you have the manifest files on your computer use the <b>Portal Client</b> to download the files described in the manifest files to your computer.
 [top](#top)
