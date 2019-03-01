@@ -64,6 +64,8 @@ The user can download the manifest file(s) which includes the information needed
 
 Click on the <b>Download->Manifest</b> menu item (see highlighted box in Figure above) to download the manifest file to the local computer. You may also optionally download the metadata associated with the files in the manifest by downloading the <b>File Metadata</b> file.
 
+
+
 <B><i>Metadata Manifest File Example</i></b>
 ```
 study_name	                  sample_name       sample_id	                        study_full_name	project_name
