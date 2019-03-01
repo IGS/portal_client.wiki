@@ -2,6 +2,6 @@
 
 1. Search for data at the [GCID data portal](http://gcid-portal.igs.umaryland.edu/). [Details](Search-for-Data-in-the-GCID-Portal.md).
 2. Add files to cart. [Details](Search-for-Data-in-the-GCID-Portal#add-to-shopping-cart).
-3. Download manifest file. [Details](Search-for-Data-in-the-GCID-Portal).
-4. Download and install the [Portal Client](). [Details]().
+3. Download manifest file. [Details](Search-for-Data-in-the-GCID-Portal#download-manifest-file).
+4. Download and install the [Portal Client](https://github.com/IGS/portal_client). [Details]().
 5. Download files.
